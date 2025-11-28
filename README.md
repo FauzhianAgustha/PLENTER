@@ -5,4 +5,4 @@
  Jurusan : Sistem Informasi
  Minat : Cyber Security
 
-saya belajar git dan github
+saya sedang belajar git dan github
